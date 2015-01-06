@@ -70,7 +70,7 @@ Today, Libraccess is the only project proposing a portal for open access publica
 - Indexing is not of the best quality  
 - No API (except for Mendeley).  
 
-**[OpenAire](https://www.openaire.eu/search/find) / [Isidore](http://www.rechercheisidore.fr/)  
+**[OpenAire](https://www.openaire.eu/search/find) / [Isidore](http://www.rechercheisidore.fr/)**  
 - Geographically limits and / or disciplinary focused.  
 
 **And Libraccess?**  
