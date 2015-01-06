@@ -144,16 +144,28 @@ In 2014, the project has matured and the timing is right to launch it. Clement L
 The list of individuals and institutional partners supporting Libraccess will continue to grow. As of now:  
 
 Organizations:  
-![EMLYON Business School](http://images.prepa-hec.org/ecole-commerce/em-lyon/em-lyon.png)
-![ERIM](https://lh4.googleusercontent.com/-1Ac8F9JcLcM/AAAAAAAAAAI/AAAAAAAAAEA/R-lt_p08gNo/photo.jpg)
+![EMLYON Business School](http://images.prepa-hec.org/ecole-commerce/em-lyon/em-lyon.png)  
+![ERIM](https://lh4.googleusercontent.com/-1Ac8F9JcLcM/AAAAAAAAAAI/AAAAAAAAAEA/R-lt_p08gNo/photo.jpg)  
 EMLYON is the 13th business school in Europe  
 ERIM is the 1st research center in management in Europe  
 
 Individuals (speaking in their personal capacity).  
-- Pablo Achard (http://pabloachard.eu/) – Delegate to the Rectorate, University of Geneva.  
-- Guillaume Cabanac (http://www.irit.fr/~Guillaume.Cabanac/) – Associate Professor at University of Toulouse.  
-- Pierre-Edouard Portier (http://liris.cnrs.fr/membres/?idn=peportie), Associate Professor at INSA, Lyon.  
-- Christophe Gueret (http://www.dans.knaw.nl/en/content/contact/christophe-gueret), Researcher at Data Archiving and Networked Services (DANS), Amsterdam.  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/pablo.png)  
+Pablo Achard (http://pabloachard.eu/) – Delegate to the Rectorate, University of Geneva, CH.  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/guillaume%20cabanac.jpg)  
+Guillaume Cabanac (http://www.irit.fr/~Guillaume.Cabanac/) – Associate Professor at University of Toulouse, FR.   
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/christophe_gueret_3.jpg)  
+Christophe Gueret (http://www.dans.knaw.nl/en/content/contact/christophe-gueret), Researcher at Data Archiving and Networked Services (DANS), Amsterdam, NL.  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Clement-Levallois.png)  
+Clement Levallois (http://www.clementlevallois.net) - Assistant Professor, EMLYON Business School, FR.  
+
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/pierre%20edouard%20portier.jpg)  
+Pierre-Edouard Portier (http://liris.cnrs.fr/membres/?idn=peportie), Associate Professor at INSA Lyon, FR.  
  
 #### 10. How do I contact Libraccess? What are the next steps?  
 
@@ -165,4 +177,6 @@ A contact: Clement Levallois: levallois@em-lyon.com @seinecle on Twitter
 
 **Next steps:**
 Libraccess is presented publicly for the first time at the “Force15” Conference in Oxford, January 2015.  
-From there, we will call on all interested parties to draft a manifesto for Libraccess, which will serve as the shared principles that will guide the development of Libraccess. Based on it; it will be possible to set up a governing body for Libraccess. Its role will be to coordinate efforts to gather resources for the creation of Libraccess. And we will finally have an open platform to serve open access to the public.  
+From there, we will call on all interested parties to draft a manifesto for Libraccess, which will serve as the shared principles that will guide the development of Libraccess. Based on it; it will be possible to set up a governing body for Libraccess. Its role will be to coordinate efforts to gather resources for the creation of Libraccess.  
+
+And we will finally have an open platform to serve open access to the public.  
