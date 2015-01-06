@@ -167,7 +167,6 @@ Christophe Gueret (http://www.dans.knaw.nl/en/content/contact/christophe-gueret)
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Clement-Levallois.png)  
 Clement Levallois (http://www.clementlevallois.net) - Assistant Professor, EMLYON Business School, FR.  
 
-
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/pierre%20edouard%20portier.jpg)  
 Pierre-Edouard Portier (http://liris.cnrs.fr/membres/?idn=peportie), Associate Professor at INSA Lyon, FR.  
  
