@@ -5,19 +5,19 @@ Proposal to strategic partners by Clement Levallois – 2014.
 (Assist. Prof. Department Markets and Innovation, EMLYON Business School)
 
 
-Proposal
-“Libraccess” is a project for a web platform indexing and creating services from international open access repositories of documents and datasets, for all scientific disciplines. We invite you to bring your support to this ambitious project.
+### 1. Summary
+“Libraccess” is a project for a web platform indexing and creating services from international open access repositories of documents and datasets, for all scientific disciplines. We invite you to bring your support to this ambitious project.  
 
-Libraccess in a few lines
-Worldwide, the new standard is to publish scientific documents and datasets in an open manner (open access, open data, open source). At the moment, these documents are scattered in different repositories, which makes them a pain to find, blocking the development of innovative uses.
-Libraccess aims to be the solution of reference for servicing open access documents. In two services:
-1.	Aggregation and servicing of documents and data. This service is offered free, with no login necessary, and managed by a not-for-profit organization.
+Worldwide, the new standard is to publish scientific documents and datasets in an open manner (open access, open data, open source). At the moment, these documents are scattered in different repositories, which makes them a pain to find, blocking the development of innovative uses.  
+Libraccess aims to be the solution of reference for servicing open access documents. In two services:  
+1. Aggregation and servicing of documents and data. This service is offered free, with no login necessary, and managed by a not-for-profit organization.  
 
-2.	Packages of services building up on the data and metadata from the documents: identification of experts, university profiles, benchmarking of publication performance. This aspect is managed by an organization fully owned by the not-for-profit organization defined in 1).
+2. Packages of services building up on the data and metadata from the documents: identification of experts, university profiles, benchmarking of publication performance. This aspect is managed by an organization fully owned by the not-for-profit organization defined in 1).  
 
-In a time when libraries are suffocated by high subscription fees, Libraccess would provide a solution for researchers to find the open access version of the documents they need. 
-1. What is open access? Why is it an opportunity today?
-What is open access?
+In a time when libraries are suffocated by high subscription fees, Libraccess would provide a solution for researchers to find the open access version of the documents they need.  
+
+### 2. What is open access? Why is it an opportunity today?
+#### What is open access?
 The activity of scientific publishing is transforming quickly. Because of the high prices of journal subscriptions paid by universities, scientists and governments are pushing for a solution where, in addition to the paper in the paying journal, a copy of the paper is made available on a public “repository”, which can be accessed for free by anyone. This is the open access model.
 The open access model exists in different variations. “Green” open access consists in submitting a copy of a scientific work to an electronic archive center (“repository”) which is public and free to access, such as HAL in France (http://hal.archives-ouvertes.fr/). Often, the agreement with the publisher forces a delay of 6 months between the publication of the paper in the journal, and the publication in the public repository. This is the “embargo” period.
 “Gold” open access is the fact that scientific articles published in journals are made available for free to the readership. Costs associated with publication are supported by the authors of the publication. There are tight conditions for which use are permitted. For example, text mining on these publications can remain prohibited without a paying license.
