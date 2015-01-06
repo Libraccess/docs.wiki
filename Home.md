@@ -5,3 +5,5 @@ The wiki contains:
 2) [[A list of supporters|list of supporters]]  
 3) [[A road map|road map]]  
 4) [[How to join or show support to Libraccess?|how to join or show support to Libraccess?]]
+
+To ask a question or participate to debates ("issues", in Github parlance), [click here](https://github.com/Libraccess/docs/issues) (you need a Github account to post, free and easy to create!).
