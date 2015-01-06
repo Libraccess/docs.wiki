@@ -24,9 +24,8 @@ Open access or scientific publications develops along the open data and open sou
 Until 2011 – 2012, open access was advocated by a minority of researchers and public actors, and sometimes perceived as a marginal phenomenon: would more than a tiny fraction of papers be ever available in open access?
 In 2013 and 2014, strong signs have shown that open access is going to become a major form of publication, and probably become the main model for publication of public scientific research.  
 Just two references to make the point:  
-- [In French][L'Open Access s'impose aux USA pour la recherche publique]
-(http://www.numerama.com/magazine/28153-l-open-access-s-impose-aux-usa-pour-la-recherche-publique.html).  
-
+- [Congress passes spending bill requiring free access to publicly funded research]
+(http://creativecommons.org/weblog/entry/41802).  
 - [European Commission Policy Initiative] (http://ec.europa.eu/research/science-society/index.cfm?fuseaction=public.topic&id=1294&lang=1).   
 
 #### 3. What is the need for Libraccess?
