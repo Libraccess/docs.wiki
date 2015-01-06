@@ -179,8 +179,8 @@ Twitter account: @libraccess
 A github account to download documents and join discussions: https://github.com/Libraccess  
 A contact: Clement Levallois: levallois@em-lyon.com @seinecle on Twitter  
 
-**Next steps:**
-*(see also the [road map here](road map)*.  
+**Next steps:**  
+*(see also the [road map here](road map))*.  
 Libraccess is presented publicly for the first time at the “Force15” Conference in Oxford, January 2015.  
 From there, we will call on all interested parties to draft a manifesto for Libraccess, which will serve as the shared principles that will guide the development of Libraccess. Based on it; it will be possible to set up a governing body for Libraccess. Its role will be to coordinate efforts to gather resources for the creation of Libraccess.  
 
