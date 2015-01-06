@@ -85,6 +85,7 @@ Today, Libraccess is the only project proposing a portal for open access publica
 #### 6. Who are the strategic partners for Libraccess? 
 Libraccess ambitions to be the leading portal for open access, worldwide. It supposes that leading actors in the movement for open access bring their support to this project.  
 Important: the list below does not imply that the organizations and individuals mentioned have brought their support to Libraccess! (but we are in the process of reaching out to all of them).  
+
 1. Open access repositories (OAR)  
 These are the most strategic partners: these are their resources that Libraccess is going to display.  
 There are hundreds of OARs, with a few dozens that are particularly central: Pubmed Central, SSRN, HAL, DANS, Arxiv, Figshare, Github and many more.  
