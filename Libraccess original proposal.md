@@ -1,6 +1,6 @@
 # “Libraccess”
 ##### Making open access widely available
-*Proposal to strategic partners by Clement Levallois – 2014.*  
+*Proposal to strategic partners by Clement Levallois – 2014, revised in 2015.*  
 
 
 ### 1. Summary
@@ -64,17 +64,21 @@ Today, Libraccess is the only project proposing a portal for open access publica
 - No connection with the user community: preventing some innovations to develop.  
 - No API  
 
-**ResearchGate / MyScienceWork / Mendeley/ScienceOpen/Academia.edu?**  
+**ResearchGate / MyScienceWork / Mendeley/Academia.edu?**  
 - No focus on open access, don’t cover open data nor open source.  
 - Focus on the creation of academic social networks / events / publishing / hosting / job postings, which are off topic here  
 - Indexing is not of the best quality  
 - No API (except for Mendeley).  
+
+**[OpenAire](https://www.openaire.eu/search/find) / [Isidore](http://www.rechercheisidore.fr/)  
+- Geographically limits and / or disciplinary focused.  
 
 **And Libraccess?**  
 - Free, without login, open source, committed to a not-for-profit model, transparent  
 - Focused on open access, including open data and open source  
 - Inclusive approach: partnerships actively sought with repos and main actors of open access  
 - Effort on R&D for indexing in linked data and user interface (data visualization)  
+- International and interdisciplinary  
 - public APIs  
 
  
