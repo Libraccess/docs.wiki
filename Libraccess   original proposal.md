@@ -52,8 +52,8 @@ Paying services will be analytical services (such as university research profile
 - What form of governance?  
 The main stake of open access is to give back the results of public research, to the public. A free model is a first facilitating condition to achieve this, but this is not enough as illustrated by the case of Mendeley. Mendeley was one of the most popular web hosting platform for open access documents (working papers, preprints, etc.). It is free to use. It did not prevent Mendeley from being bought up by Elsevier in April 2013, which created a big disappointment in the service among the proponents of open access.  
 This shows the necessity to safeguard the commitment to open access with adequate mechanisms of governance, so that users can be assured that the platform will remain loyal to its goals. Organizing Libraccess as a not-for-profit organization seems to be the only option. Different options would be available. In the French laws for example, there are the statuses of association loi 1901, or foundation, or “fonds de dotation” which would all serve the not-for-profit objective.  
- 
-#### 5. There is already Google Scholar, Researchgate… how is Libraccess different?  
+
+#### 5. There is already Google Scholar, Researchgate… how is Libraccess different?
 Today, Libraccess is the only project proposing a portal for open access publications, in agreement with the values of the open access movement. The different solutions we describe below are of great value, but they have important differences with Libraccess.  
 
 **Google Scholar?**   
