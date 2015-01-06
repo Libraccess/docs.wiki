@@ -105,7 +105,7 @@ Many organizations from the knowledge economy found their activity on the analys
  
 #### 7. What are the technical features of Libraccess?  
 
-**The backend: a robust platform to index documents** 
+**The backend: a robust platform to index documents**  
 Libraccess will not host open access documents, because this is a service already provided by the open access repositories. The added value of Libraccess is to harvest these documents in order to create an index of what these documents contain. 
 This indexation activity is a crucial one because it defines the services that Libraccess can offer. We have identified three main challenges that Libraccess will take on:  
 - Disambiguation of publications (since the same work can be published in different versions, across different repositories)  
