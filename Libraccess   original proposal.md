@@ -7,10 +7,10 @@
 “Libraccess” is a project for a web platform indexing and creating services from international open access repositories of documents and datasets, for all scientific disciplines. We invite you to bring your support to this ambitious project.  
 
 Worldwide, the new standard is to publish scientific documents and datasets in an open manner (open access, open data, open source). At the moment, these documents are scattered in different repositories, which makes them a pain to find, blocking the development of innovative uses.  
-Libraccess aims to be the solution of reference for servicing open access documents from these repositories. In two services:  
-1. Aggregation and servicing of documents and data. This service is offered free, with no login necessary, and managed by a not-for-profit organization.  
+Libraccess aims to be the solution of reference for servicing open access documents from these repositories. In two sides:  
 
-2. Packages of services building up on the data and metadata from the documents: identification of experts, university profiles, benchmarking of publication performance. This aspect is managed by an organization fully owned by the not-for-profit organization defined in 1).  
+1. Harvesting and indexing of documents, data and code contained in open access repositories, using their APIs.  
+2. Supply of services based on this index: search of documents, authors, university profiles... these services are provided to users through libraccess.org, and via APIs.
 
 In a time when libraries are suffocated by high subscription fees, Libraccess would provide a solution for researchers to find the open access version of the documents they need.  
 
