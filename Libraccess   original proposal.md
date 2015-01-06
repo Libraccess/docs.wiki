@@ -39,23 +39,17 @@ Today, libraries must cope with heavy subscription prices for scientific journal
 firms from the knowledge industry and without access to journal subscriptions need a platform of reference to find publications they can access freely. Libraccess is the service they need.
 - Serving agencies in charge of monitoring and evaluating scientific research.  
 These agencies will increasingly need to consider open access research specifically, because this research meets the requirement to be freely accessible to taxpayers. At the moment, a number of national or discipline-specific repositories provide a clear view of OA publications they contain. However, there is no view available on cross-repository (cross national, cross discipline) OA publications that agencies can rely on. Libraccess will provide this missing tool.  
-
-Most importantly: Fostering innovation  
+- Most importantly: Fostering innovation  
 Restricted access to scientific publications has slowed down innovation regarding services based on these publications. Largely under the impulse of the open access movement, innovations are finally taking off: linked data, API access, Epi-journals, altmetrics, enriched profiles for researchers, data visualizations… we observe a diversification of services based on scientific publishing.  
+
 These new services need a platform for open access publications to really thrive, and Libraccess is this missing platform. Libraccess will also be in a privileged position to develop these services directly.  
  
 #### 4. What business model and governance for Libraccess, and why?
-Business model  
-Libraccess is based on a double model: free for most of users, paying for a minority of users.
-1. Free model: open access documents… in total accordance with the values of open access  
-It is coherent that open access documents be provided in an open manner: without payment, login, or any other constraint for the user. Libraccess is conceived as a public utility service, transparent and of an excellent quality.  
-2. Paying model: services deriving from data aggregation  
-Several services have some value for institutional actors:  
-- scientometrics  
-- data mining to find experts, profiles of universities…  
-The role of the paying model would be to cover the costs of the free model. If Libraccess would secure enough funds to cover the maintenance costs of its platform, there would be no need for any paying services.  
-
-What form of governance?  
+- Business model  
+Libraccess will offer free and paying services.
+Libraccess will offer free access to its API and to the core services it will develop: doc search and author search: without payment, login, or any other constraint for the user. Libraccess is conceived as a public utility service, transparent and of an excellent quality.  
+Paying services will be analytical services (such as university research profiles) interesting research organizations and public research agencies. The role of the paying services is to cover the costs of the free model. If Libraccess would secure enough funds to cover the maintenance costs of its platform, there would be no need for any paying services.  
+- What form of governance?  
 The main stake of open access is to give back the results of public research, to the public. A free model is a first facilitating condition to achieve this, but this is not enough as illustrated by the case of Mendeley. Mendeley was one of the most popular web hosting platform for open access documents (working papers, preprints, etc.). It is free to use. It did not prevent Mendeley from being bought up by Elsevier in April 2013, which created a big disappointment in the service among the proponents of open access.  
 This shows the necessity to safeguard the commitment to open access with adequate mechanisms of governance, so that users can be assured that the platform will remain loyal to its goals. Organizing Libraccess as a not-for-profit organization seems to be the only option. Different options would be available. In the French laws for example, there are the statuses of association loi 1901, or foundation, or “fonds de dotation” which would all serve the not-for-profit objective.  
  
