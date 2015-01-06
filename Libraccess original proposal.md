@@ -148,12 +148,12 @@ In 2014, the project has matured and the timing is right to launch it. Clement L
 The list of individuals and institutional partners supporting Libraccess will continue to grow. As of now:  
 
 Organizations:  
-[](![EMLYON Business School](https://github.com/Libraccess/docs/blob/master/public_html/images/EMLYON.png)) 
+![EMLYON Business School](https://github.com/Libraccess/docs/blob/master/public_html/images/EMLYON.png) 
 ![ERIM](https://github.com/Libraccess/docs/blob/master/public_html/images/ERIM.png)  
-EMLYON is the 13th business school in Europe  
-ERIM is the 1st research center in management in Europe  
+[EMLYON](http://www.em-lyon.com) is the 13th business school in Europe  
+[ERIM](http://www.erim.eur.nl/) is the 1st research center in management in Europe  
 
-Individuals (speaking in their personal capacity).  
+Individuals (speaking in their personal capacity):  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/pablo.png)  
 Pablo Achard (http://pabloachard.eu/) – Delegate to the Rectorate, University of Geneva, CH.  
@@ -180,6 +180,7 @@ A github account to download documents and join discussions: https://github.com/
 A contact: Clement Levallois: levallois@em-lyon.com @seinecle on Twitter  
 
 **Next steps:**
+*(see also the [road map here](road map)*.  
 Libraccess is presented publicly for the first time at the “Force15” Conference in Oxford, January 2015.  
 From there, we will call on all interested parties to draft a manifesto for Libraccess, which will serve as the shared principles that will guide the development of Libraccess. Based on it; it will be possible to set up a governing body for Libraccess. Its role will be to coordinate efforts to gather resources for the creation of Libraccess.  
 
