@@ -1,4 +1,4 @@
-Libraccess is just going public (early 2015).  The list of supporters is still tiny [[list of supporters|see here]], and there is no formal process of membership yet, just a "list of supporters".  
+Libraccess is just going public (early 2015).  The list of supporters is still tiny [[see here|list of supporters]], and there is no formal process of membership yet, just a "list of supporters".  
 For the moment, drop a line to Clement Levallois: levallois@em-lyon.com to be included in the list.  
 
 Alternatively, you can:  
@@ -8,6 +8,6 @@ Alternatively, you can:
 
 Representatives of repositories and institutions fostering Open Access are welcome to join the dialogue!  
 
-When the number of supporters will permit it, we will organize a workshop or conference to setup the manifesto and organization for Libraccess. See the [roadmap](roadmap) here.  
+When the number of supporters will permit it, we will organize a workshop or conference to setup the manifesto and organization for Libraccess. See the [[roadmap here|roadmap]].  
 
 
