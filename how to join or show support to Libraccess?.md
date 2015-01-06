@@ -5,6 +5,7 @@ Alternatively, you can:
 
 - follow libraccess on twitter: https://twitter.com/Libraccess  
 - send an email to levallois@em-lyon.com to be included in a low frequency mailing list about Libraccess  
+- contribute to debates on Libraccess, ask questions ("issues", on Github), by [clicking here](https://github.com/Libraccess/docs/issues)! (needs a Github account, free and easy to create)
 
 Representatives of repositories and institutions fostering Open Access are welcome to join the dialogue!  
 
