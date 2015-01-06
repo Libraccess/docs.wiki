@@ -1,9 +1,11 @@
 # Welcome to the Libraccess community!
 
 The wiki contains:  
-1) [[Libraccess original proposal|Libraccess original proposal]]    
-2) [[A list of supporters|list of supporters]]  
-3) [[A road map|road map]]  
-4) [[How to join or show support to Libraccess?|how to join or show support to Libraccess?]]
+1. [[Libraccess original proposal|Libraccess original proposal]]    
+2. [[A list of supporters|list of supporters]]  
+3. [[A road map|road map]]  
+4. [[How to join or show support to Libraccess?|how to join or show support to Libraccess?]]
+5. [A poster illustrating Libraccess](http://www.clementlevallois.net/download/PosterA4Force2015.pdf).
+
 
 To ask a question or participate to debates ("issues", in Github parlance), [click here](https://github.com/Libraccess/docs/issues) (you need a Github account to post, free and easy to create!).
