@@ -148,8 +148,8 @@ In 2014, the project has matured and the timing is right to launch it. Clement L
 The list of individuals and institutional partners supporting Libraccess will continue to grow. As of now:  
 
 Organizations:  
-![EMLYON Business School](http://images.prepa-hec.org/ecole-commerce/em-lyon/em-lyon.png)  
-![ERIM](https://lh4.googleusercontent.com/-1Ac8F9JcLcM/AAAAAAAAAAI/AAAAAAAAAEA/R-lt_p08gNo/photo.jpg)  
+![EMLYON Business School](https://github.com/Libraccess/docs/blob/master/public_html/images/EMLYON.png) 
+![ERIM](https://github.com/Libraccess/docs/blob/master/public_html/images/ERIM.png)  
 EMLYON is the 13th business school in Europe  
 ERIM is the 1st research center in management in Europe  
 
