@@ -1,5 +1,5 @@
 # “Libraccess”
-## Provider of open access publications
+Making open access widely available
 
 Proposal to strategic partners by Clement Levallois – 2014.	
 (Assist. Prof. Department Markets and Innovation, EMLYON Business School)
