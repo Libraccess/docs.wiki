@@ -90,18 +90,13 @@ These are the most strategic partners: these are their resources that Libraccess
 There are hundreds of OARs, with a few dozens that are particularly central: Pubmed Central, SSRN, HAL, DANS, Arxiv, Figshare, Github and many more.  
 
 2. Key figures in the open access movement  
-Their collaboration will ensure that Libraccess develops without ignoring the most pressing needs and requisites of the open access movement.  
-- European Commission initiative for Open Access: OpenAire  
-- Key individuals, such as Stevan Harnad  
-- the Open Science Framework, ORCID  
+Their collaboration will ensure that Libraccess develops without ignoring the most pressing needs and requisites of the open access movement: the European Commission initiative for Open Access (OpenAire), key individuals such as Stevan Harnad, the Open Science Framework, ORCID...  
 
 3. National research agencies  
-These agencies bring a large perspective on the stakes for open access for scientific research. They can make a decisive contribution for the long term future of Libraccess.  
-- CNRS, ESRC, NSF, NWO, DFG, etc.  
+These agencies bring a large perspective on the stakes for open access for scientific research. They can make a decisive contribution for the long term future of Libraccess: the CNRS, ESRC, NSF, NWO, DFG, etc.  
 
 4. Universities, higher ed. Institutions and their libraries  
-Universities and their libraries will be the first users of Libraccess, and have an important role to play in sharing their needs and expectations.  
-- EMLYON and ERIM are the two institutions who support the Libraccess project at the moment.  
+Universities and their libraries will be the first users of Libraccess, and have an important role to play in sharing their needs and expectations. EMLYON and ERIM are the two institutions who support the Libraccess project at the moment.  
 
 5. Other organizations using scientific publications in their activities  
 Many organizations from the knowledge economy found their activity on the analysis of the scientific literature. Consulting and involving these organizations in the development of Libraccess would naturally suggest new services based on open access documents.  
