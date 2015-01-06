@@ -1,3 +1,5 @@
+**Show your support to Libraccess! Join this list!**  
+
 Libraccess was born at Erasmus University Rotterdam in 2012. Clement Levallois (then a postdoc) and Wilfred Mijnhardt (Executive policy director) imagined a service that would create visual CVs of researchers by mining their publications in open access repositories.  
 The project led to a prototype but remained in relative sleep, while we kept a close watch on the burst of initiatives in scientific open access.  
 In 2014, the project has matured and the timing is right to launch it. Clement Levallois, who moved to EMLYON Business School, is ready to carry the project to completion.  
