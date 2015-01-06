@@ -8,6 +8,6 @@ Alternatively, you can:
 
 Representatives of repositories and institutions fostering Open Access are welcome to join the dialogue!  
 
-When the number of supporters will permit it, we will organize a workshop or conference to setup the manifesto and organization for Libraccess. See the [[roadmap here|roadmap]].  
+When the number of supporters will permit it, we will organize a workshop or conference to setup the manifesto and organization for Libraccess. See the [[roadmap|roadmap]].  
 
 
