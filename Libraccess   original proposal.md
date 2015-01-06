@@ -81,25 +81,25 @@ Today, Libraccess is the only project proposing a portal for open access publica
 #### 6. Who are the strategic partners for Libraccess? 
 Libraccess ambitions to be the leading portal for open access, worldwide. It supposes that leading actors in the movement for open access bring their support to this project.  
 Important: the list below does not imply that the organizations and individuals mentioned have brought their support to Libraccess! (but we are in the process of reaching out to all of them).  
-1) Open access repositories (OAR)  
+1. Open access repositories (OAR)  
 These are the most strategic partners: these are their resources that Libraccess is going to display.  
 There are hundreds of OARs, with a few dozens that are particularly central: Pubmed Central, SSRN, HAL, DANS, Arxiv, Figshare, Github and many more.  
 
-2) Key figures in the open access movement  
+2. Key figures in the open access movement  
 Their collaboration will ensure that Libraccess develops without ignoring the most pressing needs and requisites of the open access movement.  
 - European Commission initiative for Open Access: OpenAire  
 - Key individuals, such as Stevan Harnad  
 - the Open Science Framework, ORCID  
 
-3) National research agencies  
+3. National research agencies  
 These agencies bring a large perspective on the stakes for open access for scientific research. They can make a decisive contribution for the long term future of Libraccess.  
 - CNRS, ESRC, NSF, NWO, DFG, etc.  
 
-4) Universities, higher ed. Institutions and their libraries  
+4. Universities, higher ed. Institutions and their libraries  
 Universities and their libraries will be the first users of Libraccess, and have an important role to play in sharing their needs and expectations.  
 - EMLYON and ERIM are the two institutions who support the Libraccess project at the moment.  
 
-5) Other organizations using scientific publications in their activities  
+5. Other organizations using scientific publications in their activities  
 Many organizations from the knowledge economy found their activity on the analysis of the scientific literature. Consulting and involving these organizations in the development of Libraccess would naturally suggest new services based on open access documents.  
 
  
@@ -108,30 +108,30 @@ Many organizations from the knowledge economy found their activity on the analys
 **The backend: a robust platform to index documents** 
 Libraccess will not host open access documents, because this is a service already provided by the open access repositories. The added value of Libraccess is to harvest these documents in order to create an index of what these documents contain. 
 This indexation activity is a crucial one because it defines the services that Libraccess can offer. We have identified three main challenges that Libraccess will take on:  
-1) Disambiguation of publications (since the same work can be published in different versions, across different repositories)  
-2) Disambiguation and precise identification of authors (with their affiliations, in particular).  
-3) Text mining of the full text of the documents using linked data, to arrive at a semantically rich description of documents and their inter-relations.  
+- Disambiguation of publications (since the same work can be published in different versions, across different repositories)  
+- Disambiguation and precise identification of authors (with their affiliations, in particular).  
+- Text mining of the full text of the documents using linked data, to arrive at a semantically rich description of documents and their inter-relations.  
 The platform will be created according to the principle that it should be modular (encapsulation and interfacing), so that it remains adaptable to future changes, and to make it ready to be used through public APIs.  
 
 **The frontend: an ecology of services**  
 Once the indexation running, it becomes possible to offer services based on querying these indices. The classic service is the search engine: query with keywords, return a list of publications.  
 Libraccess ambitions to create a small number of services of an excellent quality, based on the most common needs expressed by its target users. The quality of the services will stem from three principles:  
-1) relevance of use case  
-2) accuracy and transparency of the underlying data  
-3) extra care for UI design  
+- relevance of use case  
+- accuracy and transparency of the underlying data  
+- extra care for UI design  
 In addition to the services created by Libraccess, public APIs will be made available (with a special effort made on documentation) to incentivize third parties to develop their own services, for commercial or non-commercial purposes.  
  
 #### 8. What do you expect from me / from my organization?  
 Libraccess will be a project with strong international impact if it is the result from an initiative gathering major stakeholders from scientific research and the open access movement. For this reason, as a key stakeholder, we ask you for your support. You can make important contributions in three ways:  
-1) Feedback and suggestions  
+1. Feedback and suggestions  
 - on the project itself: what are the aspects of the project that appeal the most to you? What do you think is missing? What would you do differently?  
 - on your resource: how can your repository / service be used or interfaced with Libraccess? What functionality should Libraccess develop to answer best your needs on open access?  
-2) Support letter  
+2. Support letter  
 Your support to Libraccess can take the form of a declaration of support – this brings no further engagement but constitutes a precious endorsement for Libraccess. The support can take a more active form, for instance by joining in the initiatives to contact potentially interested partners. You are informed and consulted about all important phases of the development of the project.  
-3) Support in kind  
-Libraccess needs material support to develop its services. Your or a member of your organization can join the network of scientists, engineers and testers who provides ad hoc advice on the development of project. Finally and importantly, Libraccess needs financial support to get off the ground. Even a small contribution helps pay for the creation of the platform (concretely, paying the software developers and web designers).  
+3. Support in kind  
+Libraccess needs **human** and material support to develop its services. You or a member of your organization can join the network of scientists, engineers and testers who provides ad hoc advice on the development of project. Finally and importantly, Libraccess needs financial support to get off the ground. Even a small contribution helps pay for the creation of the platform (concretely, paying the software developers and web designers).  
 
-… and what is the reciprocity?  
+4. … and what is the reciprocity?  
 Libraccess is owned by the people and organizations contributing to its creation and continued existence, as long as they commit to its basic principles (open access, commitment to a perpetual not for profit model). Any party contributing to the project gets a voice in the decisions shaping Libraccess, and can claim visibility and attribution on this project.  
 Formally, this means that organizations contributing to Libraccess will have a representation in the foundation / not-for-profit organization in charge of Libraccess. Individuals who wish so will be represented in specific boards (such as a scientific board with an advisory role).  
 The objective for Libraccess is to become the undisputed world reference for accessing public research results. Do you want to be associated with it?  
@@ -144,7 +144,8 @@ In 2014, the project has matured and the timing is right to launch it. Clement L
 The list of individuals and institutional partners supporting Libraccess will continue to grow. As of now:  
 
 Organizations:  
-
+![EMLYON Business School](http://images.prepa-hec.org/ecole-commerce/em-lyon/em-lyon.png)
+![ERIM](https://lh4.googleusercontent.com/-1Ac8F9JcLcM/AAAAAAAAAAI/AAAAAAAAAEA/R-lt_p08gNo/photo.jpg)
 EMLYON is the 13th business school in Europe  
 ERIM is the 1st research center in management in Europe  
 
