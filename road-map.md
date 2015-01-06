@@ -6,7 +6,7 @@ Elaboration of the project, search for developers, search for supporters in pers
 - the project Libraccess goes public  
 - launch of the website [libraccess.org](http://libraccess.org)  
 - presentation of Libraccess at [Force2015](https://www.force11.org/meetings/force2015), a major conference in e-scholarship and resrarch communication.
-- call for supporters ([[join here|).
+- call for supporters ([[join here|how to join or show support to Libraccess?]]).
 
 ### Spring and Summer:  
 - invitation to all interested parties to bring their support to Libraccess and to start by **writing a manifesto**, and **creating a consortium**. [It is not for the fun of writing yet another pompous manifesto, but simply to make sure everybody agrees what Libraccess is meant to be!]  
