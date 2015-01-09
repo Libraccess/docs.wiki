@@ -4,3 +4,5 @@ In no particular order:
 - [Base](http://www.base-search.net/)  
 - [Rock your paper](http://www.rockyourpaper.org/)
 - [Science Open](https://www.scienceopen.com)
+- [Open Access Directory](http://oad.simmons.edu/)  
+- [OpenDOAR](http://www.opendoar.org/)
