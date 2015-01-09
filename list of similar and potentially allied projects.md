@@ -2,3 +2,4 @@ In no particular order:
 
 - [Paperity](http://paperity.org/)  
 - [Base](http://www.base-search.net/)  
+- [Rock your paper](http://www.rockyourpaper.org/)
