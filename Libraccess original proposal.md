@@ -71,7 +71,7 @@ The different solutions we describe below are of great value, but they have impo
 - No API (except for Mendeley).  
 
 **[OpenAire](https://www.openaire.eu/search/find) / [Isidore](http://www.rechercheisidore.fr/)**  
-- Geographically limits and / or disciplinary focused.  
+- Geographical limits and / or disciplinary focused.  
 
 **And Libraccess?**  
 - Free, without login, open source, committed to a not-for-profit model, transparent  
