@@ -6,3 +6,4 @@ In no particular order:
 - [Science Open](https://www.scienceopen.com)
 - [Open Access Directory](http://oad.simmons.edu/)  
 - [OpenDOAR](http://www.opendoar.org/)
+- [OpenAire](https://www.openaire.eu/)
