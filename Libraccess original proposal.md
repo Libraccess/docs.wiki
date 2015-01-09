@@ -54,7 +54,7 @@ The main stake of open access is to give back the results of public research, to
 This shows the necessity to safeguard the commitment to open access with adequate mechanisms of governance, so that users can be assured that the platform will remain loyal to its goals. Organizing Libraccess as a not-for-profit organization seems to be the only option. Different options would be available. In the French laws for example, there are the statuses of association loi 1901, or foundation, or “fonds de dotation” which would all serve the not-for-profit objective.  
 
 #### 5. There is already Google Scholar, Researchgate… how is Libraccess different?
-Today, Libraccess is the only project proposing a portal for open access publications, in agreement with the values of the open access movement. The different solutions we describe below are of great value, but they have important differences with Libraccess.  
+The different solutions we describe below are of great value, but they have important differences with Libraccess. See also this [[list of projects similar in spirit with Libraccess|list of similar and potentially allied projects]].   
 
 **Google Scholar?**   
 - No focus on open access.  
