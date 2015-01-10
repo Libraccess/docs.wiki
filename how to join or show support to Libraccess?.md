@@ -2,7 +2,7 @@ The first step is to join as an "interested observed" of the Libraccess initiati
 
 "Interested observers" agree with the following:  
 
-****NAME, FUNCTION, ORGANIZATION  ****
+_****NAME, FUNCTION, ORGANIZATION  ****_
 **(speaking for the organization: YES / NO)  **
 
 **1. find it a worthy objective to create a not-for-profit platform, international and interdisciplinary, aggregating open access resources across repositories, to make them widely available.  **
