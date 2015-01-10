@@ -9,6 +9,6 @@ The first step is to join as an "interested observed" of the Libraccess initiati
 
 **2. accept to be sent an invitation for a workshop discussing the steps towards the realization of this objective.**  
 
-Drop a line to Clement Levallois: levallois@em-lyon.com to be included in the list of interested observers.
+Drop a line to contact@libraccess.org to be included in the list of interested observers.
 
 
