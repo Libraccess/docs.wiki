@@ -1,4 +1,14 @@
-Libraccess is just going public (early 2015).  The list of supporters is still tiny [[see here|list of supporters]], and there is no formal process of membership yet, just a "list of supporters".  
+The first step is to join as an "interested observed" of the Libraccess initiative.  
+
+"Interested observers" agree with the following:  
+
+**NAME, FUNCTION, ORGANIZATION  **
+**(speaking for the organization: YES / NO)  **
+
+**1. find it a worthy objective to create a not-for-profit platform, international and interdisciplinary, aggregating open access resources across repositories, to make them widely available.  **
+**2. accept to be sent an invitation for a workshop discussing the steps towards the realization of this objective.  **
+
+
 For the moment, drop a line to Clement Levallois: levallois@em-lyon.com to be included in the list.  
 
 Alternatively, you can:  
