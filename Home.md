@@ -5,7 +5,7 @@ The wiki contains:
 2. [[List of supporters|list of supporters]]  
 3. [[List of 'interested observers' of the Libraccess initiative|list of 'interested observers' of the Libraccess initiative]]  
 4. [[Road map|road map]]  
-5. [[How to join or show support to Libraccess?|how to join or show support to Libraccess?]]  
+5. [[How to join or show support to Libraccess?|how to show support to Libraccess?]]  
 6. [Poster illustrating Libraccess](http://www.clementlevallois.net/download/PosterA4Force2015.pdf).  
 7. [[List of similar and potentially allied projects|list of similar and potentially allied projects]]  
 
