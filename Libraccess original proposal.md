@@ -121,7 +121,8 @@ Libraccess ambitions to create a small number of services of an excellent qualit
 - extra care for UI design  
 In addition to the services created by Libraccess, public APIs will be made available (with a special effort made on documentation) to incentivize third parties to develop their own services, for commercial or non-commercial purposes.  
  
-#### 8. What do you expect from me / from my organization?  
+#### 8. What do you expect from me / from my organization?
+  
 Libraccess will be a project with strong international impact if it is the result from an initiative gathering major stakeholders from scientific research and the open access movement. For this reason, as a key stakeholder, we ask you for your support. You can make important contributions in three ways:  
 1. Feedback and suggestions  
 - on the project itself: what are the aspects of the project that appeal the most to you? What do you think is missing? What would you do differently?  
