@@ -6,3 +6,9 @@ WE
 
 WE ARE:  
 
+- Pablo Achard, Delegate to the Rectorate, University of Geneva, CH.  
+- Guillaume Cabanac, Associate Professor, University of Toulouse, FR.  
+- Christophe Gueret, Researcher, Data Archiving and Networked Services (DANS), NL.  
+- Clement Levallois, Assistant Professor, EMLYON Business School, FR.  
+- Pierre-Edouard Portier, Associate Professor at INSA Lyon, FR.  
+
