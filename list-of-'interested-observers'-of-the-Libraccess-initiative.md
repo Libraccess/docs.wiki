@@ -1,3 +1,5 @@
+**Send an email to contact@libraccess.org to be added to this list**  
+
 WE  
 
 - find it a worthy objective to create a not-for-profit platform, international and interdisciplinary, aggregating open access resources across repositories, to make them widely available.  
