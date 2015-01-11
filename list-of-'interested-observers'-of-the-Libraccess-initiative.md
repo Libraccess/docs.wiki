@@ -8,9 +8,25 @@ WE
 
 WE ARE:  
 
-- Pablo Achard, Delegate to the Rectorate, University of Geneva, CH.  
-- Guillaume Cabanac, Associate Professor, University of Toulouse, FR.  
-- Christophe Gueret, Researcher, Data Archiving and Networked Services (DANS), NL.  
-- Clement Levallois, Assistant Professor, EMLYON Business School, FR.  
-- Pierre-Edouard Portier, Associate Professor at INSA Lyon, FR.  
+### Organizations  
+![EMLYON Business School](https://github.com/Libraccess/docs/blob/master/public_html/images/EMLYON.png) 
+![ERIM](https://github.com/Libraccess/docs/blob/master/public_html/images/ERIM.png)  
+[EMLYON](http://www.em-lyon.com) is the 13th business school in Europe  
+[ERIM](http://www.erim.eur.nl/) is the 1st research center in management in Europe  
 
+### Individuals (speaking in their personal capacity)  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/pablo.png)  
+Pablo Achard (http://pabloachard.eu/) – Delegate to the Rectorate, University of Geneva, CH.  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/guillaume%20cabanac.jpg)  
+Guillaume Cabanac (http://www.irit.fr/~Guillaume.Cabanac/) – Associate Professor at University of Toulouse, FR.   
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/christophe_gueret_3.jpg)  
+Christophe Gueret (http://www.dans.knaw.nl/en/content/contact/christophe-gueret), Researcher at Data Archiving and Networked Services (DANS), Amsterdam, NL.  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Clement-Levallois.png)  
+Clement Levallois (http://www.clementlevallois.net) - Assistant Professor, EMLYON Business School, FR.  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/pierre%20edouard%20portier.jpg)  
+Pierre-Edouard Portier (http://liris.cnrs.fr/membres/?idn=peportie), Associate Professor at INSA Lyon, FR.  
