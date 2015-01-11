@@ -1,4 +1,4 @@
-The first step is to join as an "interested observed" of the Libraccess initiative.  
+The most useful step is to join the [[list of 'interested observers' of the Libraccess initiative|list of 'interested observers' of the Libraccess initiative]].    
 
 "Interested observers" agree with the following:  
 
