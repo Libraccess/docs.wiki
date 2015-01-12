@@ -44,4 +44,8 @@ Silvio Peroni (http://www.essepuntato.it/), PostDoc, Dept of Computer Science an
 Francesco Osborne (http://kmi.open.ac.uk/people/member/francesco-osborne), PhD student, KMi, The Open University, UK.  
 
 Steve Diggs (http://cchdo.ucsd.edu/), Manager of Hydrographic Data, CCHDO, US.  
+
+Tobias Kuhn (http://www.tkuhn.ch/), PostDoc, ETH Zurich  
+
+Ross Mounce (http://www.rossmounce.co.uk), PostDoc, University of Bath 
  
