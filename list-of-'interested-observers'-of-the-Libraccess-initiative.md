@@ -43,12 +43,16 @@ Silvio Peroni (http://www.essepuntato.it/), PostDoc, Dept of Computer Science an
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Francesco Osborne.png)  
 Francesco Osborne (http://kmi.open.ac.uk/people/member/francesco-osborne), PhD student, KMi, The Open University, UK.  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Steve Diggs.png)  
 Steve Diggs (http://cchdo.ucsd.edu/), Manager of Hydrographic Data, CCHDO, US.  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Tobias Kuhn.jpg)  
 Tobias Kuhn (http://www.tkuhn.ch/), PostDoc, ETH Zurich  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Ross Mounce.png)  
 Ross Mounce (http://www.rossmounce.co.uk), PostDoc, University of Bath 
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Scott Edmunds.png)  
 Scott Edmunds (https://www.linkedin.com/profile/view?id=77501757), Executive Director, GigaScience  
 
 
