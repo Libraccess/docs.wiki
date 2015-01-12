@@ -61,5 +61,13 @@ Thomas Arildsen (http://kom.aau.dk/~tha/), Assistant Professor, Aalbord Universi
 Edward J. Haas, Sr. Scientist in Patient Safety, AstraZeneca, US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Bjorn Brembs.png)  
-Björn Brembs (http://bjoern.brembs.net/), Professor of Neurogenetics, Universität Regensburg,DE.  
- 
+Björn Brembs (http://www.brembs.net/), Professor of Neurogenetics, Universität Regensburg,DE  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Bjorn Brembs.png)  
+Alexander Hoekstra (https://www.linkedin.com/in/alexhoekstra), Scientists and entrepreneur, Mind First Foundation & Harvard Medical School, US  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Anita Bandrowski.jpg)  
+Anita Bandrowski (http://scholar.google.fr/citations?user=7cao0LQAAAAJ&hl=en), Researcher and project manager, Neuroscience Information Network, UCSD  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Anita Bandrowski.jpg)  
+Jon Tennant (http://blogs.egu.eu/network/palaeoblog/author/tennant/), PhD student, Imperial College London.
