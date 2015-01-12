@@ -35,6 +35,7 @@ Ivan Herman (http://www.w3.org/People/Ivan/), Digital Publishing Activity Lead, 
 
 Katherine Skinner (http://educopia.org/staff/katherine-skinner), Executive Director, Educopia.  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Silvio-Peroni.png)  
 Silvio Peroni (http://www.essepuntato.it/), PostDoc, Dept of Computer Science and Engineering, Univ. of Bologna (IT).  
 
 Francesco Osborne (http://kmi.open.ac.uk/people/member/francesco-osborne), PhD student, KMi, The Open University, UK.  
