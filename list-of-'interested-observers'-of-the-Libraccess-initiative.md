@@ -43,4 +43,5 @@ Silvio Peroni (http://www.essepuntato.it/), PostDoc, Dept of Computer Science an
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Francesco Osborne.png)  
 Francesco Osborne (http://kmi.open.ac.uk/people/member/francesco-osborne), PhD student, KMi, The Open University, UK.  
 
+Steve Diggs (http://cchdo.ucsd.edu/), Manager of Hydrographic Data, CCHDO, US.  
  
