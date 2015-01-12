@@ -58,4 +58,5 @@ Scott Edmunds (https://www.linkedin.com/profile/view?id=77501757), Executive Dir
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Thomas Arildsen.jpg)  
 Thomas Arildsen (http://kom.aau.dk/~tha/), Assistant Professor, Aalbord University, DK  
 
+Edward J. Haas, Expert Drug Safety, AstraZeneca, US
  
