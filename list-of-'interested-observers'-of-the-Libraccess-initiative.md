@@ -67,11 +67,13 @@ Björn Brembs (http://www.brembs.net/), Professor of Neurogenetics, Universität
 Alexander Hoekstra (https://www.linkedin.com/in/alexhoekstra), Scientists and entrepreneur, Mind First Foundation & Harvard Medical School, US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Anita Bandrowski.jpg)  
-Anita Bandrowski (http://scholar.google.fr/citations?user=7cao0LQAAAAJ&hl=en), Researcher and project manager, Neuroscience Information Network, UCSD  
+Anita Bandrowski (http://scholar.google.fr/citations?user=7cao0LQAAAAJ&hl=en), Researcher and project manager, Neuroscience Information Network, UCSD, US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Jon Tennant.jpg)  
-Jon Tennant (http://blogs.egu.eu/network/palaeoblog/author/tennant/), PhD student, Imperial College London.
+Jon Tennant (http://blogs.egu.eu/network/palaeoblog/author/tennant/), PhD student, Imperial College London, UK
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Richard Smith-Unna.jpg)  
-Richard Smith-Unna.jpg (http://blahah.net/), PhD student, University of Cambridge.
+Richard Smith-Unna (http://blahah.net/), PhD student, University of Cambridge, UK  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Scott Weingart.jpg)  
+Scott Weingart (http://www.scottbot.net/HIAL/), PhD student, Cyberinfrastructure for Network Science Center, Indiana University.  
