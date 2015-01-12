@@ -37,4 +37,6 @@ Katherine Skinner (http://educopia.org/staff/katherine-skinner), Executive Direc
 
 Silvio Peroni (http://www.essepuntato.it/), PostDoc, Dept of Computer Science and Engineering, Univ. of Bologna (IT).  
 
+Francesco Osborne (http://kmi.open.ac.uk/people/member/francesco-osborne), PhD student, KMi, The Open University, UK.  
+
  
