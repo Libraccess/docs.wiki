@@ -172,7 +172,6 @@ Pierre-Edouard Portier (http://liris.cnrs.fr/membres/?idn=peportie), Associate P
 **Contact:**  
 Libraccess website: www.libraccess.org  
 Twitter account: @libraccess  
-Email: contact@libraccess.org  
 A github account to download documents and join discussions: https://github.com/Libraccess  
 A human: Clement Levallois, levallois@em-lyon.com / @seinecle on Twitter  
 
