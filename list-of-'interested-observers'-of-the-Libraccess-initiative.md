@@ -78,10 +78,15 @@ Richard Smith-Unna (http://blahah.net/), PhD student, University of Cambridge, U
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Scott Weingart.jpg)  
 Scott Weingart (http://www.scottbot.net/HIAL/), PhD student, Cyberinfrastructure for Network Science Center, Indiana University.  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Maryann Martone.png)  
 Maryann Martone (https://www.force11.org/user/81), co-director of the National Center for Microscopy and Imaging Research (NCMIR), University of California, San Diego, US  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Graham Steel.png)  
 Graham Steel (http://contentmine.org/#), Community Manager at ContentMine, UK  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/E F. Van de Velde.jpg)  
 Eric F. Van de Velde (http://www.ndltd.org/a/ndltd.org/ndltd/directory/board-of-directors/eric-f-van-de-velde), strategic consultant, NDLTD, US  
 
-Zohreh Zahedi (https://www.linkedin.com/in/zohrehzahedi).
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Zohreh Zahedi.jpg)  
+Zohreh Zahedi (https://www.linkedin.com/in/zohrehzahedi), PhD candidate, CWTS, University of Leiden, NL  
+
