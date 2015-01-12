@@ -48,4 +48,8 @@ Steve Diggs (http://cchdo.ucsd.edu/), Manager of Hydrographic Data, CCHDO, US.
 Tobias Kuhn (http://www.tkuhn.ch/), PostDoc, ETH Zurich  
 
 Ross Mounce (http://www.rossmounce.co.uk), PostDoc, University of Bath 
+
+Scott Edmunds (http://), Executive Director, GigaScience  
+
+
  
