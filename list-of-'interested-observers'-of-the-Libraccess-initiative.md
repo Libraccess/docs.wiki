@@ -63,7 +63,7 @@ Edward J. Haas, Sr. Scientist in Patient Safety, AstraZeneca, US
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Bjorn Brembs.png)  
 Björn Brembs (http://www.brembs.net/), Professor of Neurogenetics, Universität Regensburg,DE  
 
-![](https://github.com/Libraccess/docs/blob/master/public_html/images/Bjorn Brembs.png)  
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Alex Hoekstra.jpg)  
 Alexander Hoekstra (https://www.linkedin.com/in/alexhoekstra), Scientists and entrepreneur, Mind First Foundation & Harvard Medical School, US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Anita Bandrowski.jpg)  
