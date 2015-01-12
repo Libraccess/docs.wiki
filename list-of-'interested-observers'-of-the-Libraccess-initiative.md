@@ -78,6 +78,8 @@ Richard Smith-Unna (http://blahah.net/), PhD student, University of Cambridge, U
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Scott Weingart.jpg)  
 Scott Weingart (http://www.scottbot.net/HIAL/), PhD student, Cyberinfrastructure for Network Science Center, Indiana University.  
 
-Maryann Martone (https://www.force11.org/user/81), co-director of the National Center for Microscopy and Imaging Research (NCMIR), University of California, San Diego  
+Maryann Martone (https://www.force11.org/user/81), co-director of the National Center for Microscopy and Imaging Research (NCMIR), University of California, San Diego, US  
 
-Graham Steel (http://contentmine.org/#), Community Manager at ContentMine.  
+Graham Steel (http://contentmine.org/#), Community Manager at ContentMine, UK  
+
+Eric F. Van de Velde (http://www.ndltd.org/a/ndltd.org/ndltd/directory/board-of-directors/eric-f-van-de-velde), strategic consultant, NDLTD, US  
