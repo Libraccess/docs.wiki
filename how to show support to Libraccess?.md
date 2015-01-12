@@ -6,6 +6,6 @@ The most useful step is to join the [[list of 'interested observers' of the Libr
 
 **2. I accept to be sent an invitation for a workshop discussing the steps towards the realization of this objective.**  
 
-Drop a line to contact@libraccess.org to be included in the list of interested observers!  
+Drop a line to levallois@em-lyon.com to be included in the list of interested observers!  
 
 You can also [follow Libraccess and spread the word](https://twitter.com/libraccess) on Twitter!
