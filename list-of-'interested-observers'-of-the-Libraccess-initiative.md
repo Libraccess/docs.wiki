@@ -59,4 +59,7 @@ Scott Edmunds (https://www.linkedin.com/profile/view?id=77501757), Executive Dir
 Thomas Arildsen (http://kom.aau.dk/~tha/), Assistant Professor, Aalbord University, DK  
 
 Edward J. Haas, Sr. Scientist in Patient Safety, AstraZeneca, US  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Bjorn Brembs.png)  
+Björn Brembs (http://bjoern.brembs.net/), Professor of Neurogenetics, Universität Regensburg,DE.  
  
