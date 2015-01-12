@@ -52,7 +52,7 @@ Tobias Kuhn (http://www.tkuhn.ch/), PostDoc, ETH Zurich
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Ross Mounce.png)  
 Ross Mounce (http://www.rossmounce.co.uk), PostDoc, University of Bath 
 
-![](https://github.com/Libraccess/docs/blob/master/public_html/images/Scott Edmunds.png)  
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Scott Edmunds.jpg)  
 Scott Edmunds (https://www.linkedin.com/profile/view?id=77501757), Executive Director, GigaScience  
 
 
