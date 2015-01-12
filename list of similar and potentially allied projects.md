@@ -9,3 +9,5 @@ In no particular order:
 - [OpenAire](https://www.openaire.eu/)  
 - [DOAJ](http://doaj.org/)  
 - [CORE](http://core.kmi.open.ac.uk/)  
+- [Dataverse](http://dataverse.org/)  
+
