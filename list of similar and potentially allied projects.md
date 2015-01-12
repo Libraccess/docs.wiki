@@ -8,4 +8,4 @@ In no particular order:
 - [OpenDOAR](http://www.opendoar.org/)
 - [OpenAire](https://www.openaire.eu/)  
 - [DOAJ](http://doaj.org/)  
-- CORE (http://core.kmi.open.ac.uk/)  
+- [CORE](http://core.kmi.open.ac.uk/)  
