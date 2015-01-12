@@ -7,4 +7,5 @@ In no particular order:
 - [Open Access Directory](http://oad.simmons.edu/)  
 - [OpenDOAR](http://www.opendoar.org/)
 - [OpenAire](https://www.openaire.eu/)  
-- [DOAJ](http://doaj.org/)
+- [DOAJ](http://doaj.org/)  
+- CORE (http://core.kmi.open.ac.uk/)  
