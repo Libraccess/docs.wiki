@@ -71,3 +71,7 @@ Anita Bandrowski (http://scholar.google.fr/citations?user=7cao0LQAAAAJ&hl=en), R
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Jon Tennant.jpg)  
 Jon Tennant (http://blogs.egu.eu/network/palaeoblog/author/tennant/), PhD student, Imperial College London.
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Richard Smith-Unna.jpg)  
+Richard Smith-Unna.jpg (http://blahah.net/), PhD student, University of Cambridge.
+
