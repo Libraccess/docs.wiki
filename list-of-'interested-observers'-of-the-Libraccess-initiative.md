@@ -33,4 +33,5 @@ Pierre-Edouard Portier (http://liris.cnrs.fr/membres/?idn=peportie), Associate P
 
 Ivan Herman (http://www.w3.org/People/Ivan/), Digital Publishing Activity Lead, W3C. 
 
+Katherine Skinner (http://educopia.org/staff/katherine-skinner), Executive Director, Educopia.  
  
