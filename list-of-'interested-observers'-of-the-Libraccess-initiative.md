@@ -56,7 +56,7 @@ Ross Mounce (http://www.rossmounce.co.uk), PostDoc, University of Bath, UK
 Scott Edmunds (https://www.linkedin.com/profile/view?id=77501757), Executive Director, GigaScience, HK  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Thomas Arildsen.jpg)  
-Thomas Arildsen (http://kom.aau.dk/~tha/), Assistant Professor, Aalbord University, DK  
+Thomas Arildsen (http://kom.aau.dk/~tha/), Associate Professor, Aalborg University, DK  
 
 Edward J. Haas, Sr. Scientist in Patient Safety, AstraZeneca, US  
 
