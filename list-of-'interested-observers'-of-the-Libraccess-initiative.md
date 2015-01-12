@@ -76,7 +76,7 @@ Jon Tennant (http://blogs.egu.eu/network/palaeoblog/author/tennant/), PhD studen
 Richard Smith-Unna (http://blahah.net/), PhD student, University of Cambridge, UK  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Scott Weingart.jpg)  
-Scott Weingart (http://www.scottbot.net/HIAL/), PhD student, Cyberinfrastructure for Network Science Center, Indiana University.  
+Scott Weingart (http://www.scottbot.net/HIAL/), PhD student, Cyberinfrastructure for Network Science Center, Indiana University, US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Maryann Martone.png)  
 Maryann Martone (https://www.force11.org/user/81), co-director of the National Center for Microscopy and Imaging Research (NCMIR), University of California, San Diego, US  
