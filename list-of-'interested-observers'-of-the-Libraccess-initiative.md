@@ -17,43 +17,45 @@ WE ARE:
 ### Individuals (speaking in their personal capacity)  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/pablo.png)  
-Pablo Achard (http://pabloachard.eu/) – Delegate to the Rectorate, University of Geneva, CH.  
+Pablo Achard (http://pabloachard.eu/) – Delegate to the Rectorate, University of Geneva, CH  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/guillaume%20cabanac.jpg)  
-Guillaume Cabanac (http://www.irit.fr/~Guillaume.Cabanac/) – Associate Professor at University of Toulouse, FR.   
+Guillaume Cabanac (http://www.irit.fr/~Guillaume.Cabanac/) – Associate Professor at University of Toulouse, FR   
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/christophe_gueret_3.jpg)  
-Christophe Gueret (http://www.dans.knaw.nl/en/content/contact/christophe-gueret), Researcher at Data Archiving and Networked Services (DANS), Amsterdam, NL.  
+Christophe Gueret (http://www.dans.knaw.nl/en/content/contact/christophe-gueret), Researcher at Data Archiving and Networked Services (DANS), Amsterdam, NL  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Clement-Levallois.png)  
-Clement Levallois (http://www.clementlevallois.net) - Assistant Professor, EMLYON Business School, FR.  
+Clement Levallois (http://www.clementlevallois.net) - Assistant Professor, EMLYON Business School, FR  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/pierre%20edouard%20portier.jpg)  
-Pierre-Edouard Portier (http://liris.cnrs.fr/membres/?idn=peportie), Associate Professor at INSA Lyon, FR. 
+Pierre-Edouard Portier (http://liris.cnrs.fr/membres/?idn=peportie), Associate Professor at INSA Lyon, FR 
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Ivan Herman.jpg)  
-Ivan Herman (http://www.w3.org/People/Ivan/), Digital Publishing Activity Lead, W3C. 
+Ivan Herman (http://www.w3.org/People/Ivan/), Digital Publishing Activity Lead, W3C 
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Katherine Skinner.jpg)  
-Katherine Skinner (http://educopia.org/staff/katherine-skinner), Executive Director, Educopia.  
+Katherine Skinner (http://educopia.org/staff/katherine-skinner), Executive Director, Educopia  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Silvio Peroni.png)  
-Silvio Peroni (http://www.essepuntato.it/), PostDoc, Dept of Computer Science and Engineering, Univ. of Bologna (IT).  
+Silvio Peroni (http://www.essepuntato.it/), PostDoc, Dept of Computer Science and Engineering, Univ. of Bologna (IT)  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Francesco Osborne.png)  
-Francesco Osborne (http://kmi.open.ac.uk/people/member/francesco-osborne), PhD student, KMi, The Open University, UK.  
+Francesco Osborne (http://kmi.open.ac.uk/people/member/francesco-osborne), PhD student, KMi, The Open University, UK  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Steve Diggs.png)  
-Steve Diggs (http://cchdo.ucsd.edu/), Manager of Hydrographic Data, CCHDO, US.  
+Steve Diggs (http://cchdo.ucsd.edu/), Manager of Hydrographic Data, CCHDO, US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Tobias Kuhn.jpg)  
-Tobias Kuhn (http://www.tkuhn.ch/), PostDoc, ETH Zurich  
+Tobias Kuhn (http://www.tkuhn.ch/), PostDoc, ETH Zurich, CH  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Ross Mounce.png)  
-Ross Mounce (http://www.rossmounce.co.uk), PostDoc, University of Bath 
+Ross Mounce (http://www.rossmounce.co.uk), PostDoc, University of Bath, UK 
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Scott Edmunds.jpg)  
-Scott Edmunds (https://www.linkedin.com/profile/view?id=77501757), Executive Director, GigaScience  
+Scott Edmunds (https://www.linkedin.com/profile/view?id=77501757), Executive Director, GigaScience, HK  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Thomas Arildsen.jpg)  
+Thomas Arildsen (http://kom.aau.dk/~tha/), Assistant Professor, Aalbord University, DK  
 
  
