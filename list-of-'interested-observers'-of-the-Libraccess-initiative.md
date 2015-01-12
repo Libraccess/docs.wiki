@@ -83,3 +83,5 @@ Maryann Martone (https://www.force11.org/user/81), co-director of the National C
 Graham Steel (http://contentmine.org/#), Community Manager at ContentMine, UK  
 
 Eric F. Van de Velde (http://www.ndltd.org/a/ndltd.org/ndltd/directory/board-of-directors/eric-f-van-de-velde), strategic consultant, NDLTD, US  
+
+Zohreh Zahedi (https://www.linkedin.com/in/zohrehzahedi).
