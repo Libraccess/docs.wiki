@@ -69,5 +69,5 @@ Alexander Hoekstra (https://www.linkedin.com/in/alexhoekstra), Scientists and en
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Anita Bandrowski.jpg)  
 Anita Bandrowski (http://scholar.google.fr/citations?user=7cao0LQAAAAJ&hl=en), Researcher and project manager, Neuroscience Information Network, UCSD  
 
-![](https://github.com/Libraccess/docs/blob/master/public_html/images/Anita Bandrowski.jpg)  
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Jon Tennant.jpg)  
 Jon Tennant (http://blogs.egu.eu/network/palaeoblog/author/tennant/), PhD student, Imperial College London.
