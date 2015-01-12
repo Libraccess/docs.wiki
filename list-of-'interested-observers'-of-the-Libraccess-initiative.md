@@ -1,4 +1,4 @@
-**Send an email to contact@libraccess.org to be added to this list**  
+**Send an email to levallois@em-lyon.com to be added to this list**  
 
 WE  
 
