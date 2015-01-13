@@ -1,5 +1,6 @@
 In no particular order:  
 
+- [Jurn](http://www.jurn.org/)
 - [Paperity](http://paperity.org/)  
 - [Base](http://www.base-search.net/)  
 - [Rock your paper](http://www.rockyourpaper.org/)
