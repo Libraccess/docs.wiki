@@ -10,4 +10,5 @@ In no particular order:
 - [DOAJ](http://doaj.org/)  
 - [CORE](http://core.kmi.open.ac.uk/)  
 - [Dataverse](http://dataverse.org/)  
+- [Standard Analytics](http://standardanalytics.io/)  
 
