@@ -92,3 +92,7 @@ Zohreh Zahedi (https://www.linkedin.com/in/zohrehzahedi), PhD candidate, CWTS, U
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Amy Saunders.jpg)  
 Amy Saunders (http://rmit.libguides.com/profile/AmySaunders), Liaison Librarian (School of Media and Communication), RMIT University Library, AU
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Juliya Ziskina.jpg)  
+Juliya Ziskina (www.linkedin.com/pub/juliya-ziskina/49/442/3a4/) -- Law student at the University of Washington School of Law, US  
+
