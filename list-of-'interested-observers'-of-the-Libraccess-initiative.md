@@ -90,3 +90,5 @@ Eric F. Van de Velde (http://www.ndltd.org/a/ndltd.org/ndltd/directory/board-of-
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Zohreh Zahedi.jpg)  
 Zohreh Zahedi (https://www.linkedin.com/in/zohrehzahedi), PhD candidate, CWTS, University of Leiden, NL  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Amy Saunders.jpg)  
+Amy Saunders (http://rmit.libguides.com/profile/AmySaunders), Liaison Librarian (School of Media and Communication), RMIT University Library, AU
