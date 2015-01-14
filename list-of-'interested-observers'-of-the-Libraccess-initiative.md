@@ -106,4 +106,5 @@ Christiane Klinner (http://www.researchgate.net/profile/Christiane_Klinner), Fac
 
 Hugh Rundle (https://www.hughrundle.net/), Librarian, Melbourne, AU  
 
-  
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Elifsu Sabuncu.jpg)  
+Elifsu Sabuncu (http://www.deuxieme-labo.fr/equipe/elifsu-sabuncu/) - Ex-research scientist, co-founder Deuxième Labo, FR  
