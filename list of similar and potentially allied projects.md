@@ -12,5 +12,5 @@ In no particular order:
 - [CORE](http://core.kmi.open.ac.uk/)  
 - [Dataverse](http://dataverse.org/)  
 - [Standard Analytics](http://standardanalytics.io/)  
-- COS (http://centerforopenscience.org/about_mission/)  
+- [COS](http://centerforopenscience.org/about_mission/)  
 
