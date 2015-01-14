@@ -9,7 +9,9 @@ Elaboration of the project, search for developers, search for supporters in pers
 - call for supporters ([[join here|list of 'interested observers' of the Libraccess initiative]]).
 
 ### Spring and Summer:  
-- invitation to all interested parties to bring their support to Libraccess and to start by **writing a manifesto**, and **creating a consortium**. [It is not for the fun of writing yet another pompous manifesto, but simply to make sure everybody agrees what Libraccess is meant to be!]  
+invitation to all interested parties to gather and give life to Libraccess. Concrete steps can include:  
+- applying for a [COST action](http://www.cost.eu/) to facilitate networking.  
+- gathering and writing the first principles that will define Libraccess (including technologically, legally...)  
 
 ### Then...  
-- Supporters of Libraccess join efforts to gather the resources necessary to build Libraccess (grant writing anybody?).  
+- Supporters of Libraccess join efforts to gather the resources necessary to build Libraccess (grant writing for H2020?).  
