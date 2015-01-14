@@ -99,4 +99,6 @@ Juliya Ziskina (www.linkedin.com/pub/juliya-ziskina/49/442/3a4/) -- Law student 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Christiane Klinner.jpg)  
 Christiane Klinner (http://www.researchgate.net/profile/Christiane_Klinner), Faculty member, Centre for Values, Ethics and the Law in Medicine, University of Sydney, AU  
 
+Hugh Rundle (https://www.hughrundle.net/), Librarian, Melbourne, AU  
+
   
