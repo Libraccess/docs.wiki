@@ -9,10 +9,15 @@ WE
 WE ARE:  
 
 ### Organizations  
-![EMLYON Business School](https://github.com/Libraccess/docs/blob/master/public_html/images/EMLYON.png) 
-![ERIM](https://github.com/Libraccess/docs/blob/master/public_html/images/ERIM.png)  
+![EMLYON Business School](https://github.com/Libraccess/docs/blob/master/public_html/images/EMLYON.png)  
 [EMLYON](http://www.em-lyon.com) is the 13th business school in Europe  
+
+![ERIM](https://github.com/Libraccess/docs/blob/master/public_html/images/ERIM.png)  
 [ERIM](http://www.erim.eur.nl/) is the 1st research center in management in Europe  
+
+![Ubiquity Press](https://github.com/Libraccess/docs/blob/master/public_html/images/Ubiquity Press.png)  
+[Ubiquity Press](http://www.ubiquitypress.com/) is an open access publisher of peer-reviewed academic journals, books and data.  
+
 
 ### Individuals (speaking in their personal capacity)  
 
