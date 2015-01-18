@@ -111,3 +111,6 @@ Elifsu Sabuncu (http://www.deuxieme-labo.fr/equipe/elifsu-sabuncu/) - Ex-researc
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Petr Knoth.png)  
 Petr Knoth (http://people.kmi.open.ac.uk/petr/), Research Associate, Knowledge Media Institute, The Open University, UK  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Michael Ellis.jpg)  
+Michael Ellis (https://www.linkedin.com/profile/view?id=22839328), Managing Director, ACI Information Group (formerly Newstex), NL  
