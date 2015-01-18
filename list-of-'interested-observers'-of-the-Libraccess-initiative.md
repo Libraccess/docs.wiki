@@ -66,10 +66,10 @@ Thomas Arildsen (http://kom.aau.dk/~tha/), Associate Professor, Aalborg Universi
 Edward J. Haas, Sr. Scientist in Patient Safety, AstraZeneca, US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Bjorn Brembs.png)  
-Björn Brembs (http://www.brembs.net/), Professor of Neurogenetics, Universität Regensburg,DE  
+Björn Brembs (http://www.brembs.net/), Professor of Neurogenetics, Universität Regensburg, DE  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Alex Hoekstra.jpg)  
-Alexander Hoekstra (https://www.linkedin.com/in/alexhoekstra), Scientists and entrepreneur, Mind First Foundation & Harvard Medical School, US  
+Alexander Hoekstra (https://www.linkedin.com/in/alexhoekstra), Scientist and entrepreneur, Mind First Foundation & Harvard Medical School, US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Anita Bandrowski.jpg)  
 Anita Bandrowski (http://scholar.google.fr/citations?user=7cao0LQAAAAJ&hl=en), Researcher and project manager, Neuroscience Information Network, UCSD, US  
@@ -108,3 +108,6 @@ Hugh Rundle (https://www.hughrundle.net/), Librarian, Melbourne, AU
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Elifsu Sabuncu.jpg)  
 Elifsu Sabuncu (http://www.deuxieme-labo.fr/equipe/elifsu-sabuncu/) - Ex-research scientist, co-founder Deuxième Labo, FR  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Petr Knoth.png)  
+Petr Knoth (http://people.kmi.open.ac.uk/petr/), Research Associate, Knowledge Media Institute, The Open University, UK  
