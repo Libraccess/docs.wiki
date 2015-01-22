@@ -114,3 +114,6 @@ Petr Knoth (http://people.kmi.open.ac.uk/petr/), Research Associate, Knowledge M
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Michael Ellis.jpg)  
 Michael Ellis (https://www.linkedin.com/profile/view?id=22839328), Managing Director, ACI Information Group (formerly Newstex), NL  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Antonin Benoit Diouf.jpg)  
+Antonin Benoit Diouf (https://www.linkedin.com/in/tonyben), Head, Library & Documentation Division IDEP - UN, SN  
