@@ -117,3 +117,6 @@ Michael Ellis (https://www.linkedin.com/profile/view?id=22839328), Managing Dire
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Antonin Benoit Diouf.jpg)  
 Antonin Benoit Diouf (https://www.linkedin.com/in/tonyben), Head, Library & Documentation Division IDEP - UN, SN  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Charles Jones.jpg)  
+Charles Jones (http://ancientworldonline.blogspot.com/), editor and compilor of The Ancient World Online (http://ancientworldonline.blogspot.com/) and co-editor of AMIR:  Access to Mideast and Islamic Resources (http://amirmideast.blogspot.com/)  
