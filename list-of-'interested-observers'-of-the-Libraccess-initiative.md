@@ -120,3 +120,7 @@ Antonin Benoit Diouf (https://www.linkedin.com/in/tonyben), Head, Library & Docu
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Charles Jones.jpg)  
 Charles Jones (http://ancientworldonline.blogspot.com/), editor and compilor of The Ancient World Online (http://ancientworldonline.blogspot.com/) and co-editor of AMIR:  Access to Mideast and Islamic Resources (http://amirmideast.blogspot.com/)  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Miguel Eduardo Gil Biraud.jpg)  
+Miguel G.E. Biraud (https://www.linkedin.com/in/migueleduardogil), Freelance software developer, Leiden, NL  
+
