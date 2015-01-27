@@ -119,8 +119,10 @@ Michael Ellis (https://www.linkedin.com/profile/view?id=22839328), Managing Dire
 Antonin Benoit Diouf (https://www.linkedin.com/in/tonyben), Head, Library & Documentation Division IDEP - UN, SN  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Charles Jones.jpg)  
-Charles Jones (http://ancientworldonline.blogspot.com/), editor and compilor of The Ancient World Online (http://ancientworldonline.blogspot.com/) and co-editor of AMIR:  Access to Mideast and Islamic Resources (http://amirmideast.blogspot.com/)  
+Charles Jones (http://ancientworldonline.blogspot.com/), editor and compilor of The Ancient World Online (http://ancientworldonline.blogspot.com/) and co-editor of AMIR:  Access to Mideast and Islamic Resources (http://amirmideast.blogspot.com/), US  
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Miguel E Gil Biraud.jpg)  
 Miguel E. Gil Biraud (https://www.linkedin.com/in/migueleduardogil), Freelance software developer, Leiden, NL  
 
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Antonin Delpeuch.jpg)  
+Antonin Delpeuch (http://antonin.delpeuch.eu/), Graduate student at the computer science Department of École Normale Supérieure, in Paris, FR  
