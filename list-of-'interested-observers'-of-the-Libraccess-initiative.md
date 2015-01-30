@@ -126,3 +126,6 @@ Miguel E. Gil Biraud (https://www.linkedin.com/in/migueleduardogil), Freelance s
 
 ![](https://github.com/Libraccess/docs/blob/master/public_html/images/Antonin Delpeuch.jpg)  
 Antonin Delpeuch (http://antonin.delpeuch.eu/), Graduate student at the computer science Department of École Normale Supérieure, in Paris, FR  
+
+![](https://github.com/Libraccess/docs/blob/master/public_html/images/Jodi Schneider.jpg)  
+Jodi Schneider (http://jodischneider.com/jodi.html), Researcher in Linked Data, INRIA, Sophia Antipolis, FR  
